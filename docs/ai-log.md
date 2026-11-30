@@ -6,9 +6,6 @@ Purpose: Document AI assistance, review findings, corrections, and lessons learn
 
 Build 1: Domain Core in the Terminal
 
-Date: [Enter date]
-AI Tool Used: ChatGPT (GPT-6)
-
 1. What I Asked
 
 I asked the AI to implement the first build of the Event Ticketing application using plain JavaScript, Node.js 22.13+, and ES modules without external packages.

@@ -1,0 +1,21 @@
+{
+  "name": "dsa-group-42",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AyobamiOluwasegunLawal/dsa-group-42.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AyobamiOluwasegunLawal/dsa-group-42/issues"
+  },
+  "homepage": "https://github.com/AyobamiOluwasegunLawal/dsa-group-42#readme"
+}
